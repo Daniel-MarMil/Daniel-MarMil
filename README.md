@@ -4,7 +4,7 @@
 
 <p>
   <a href="https://www.linkedin.com/in/danielmalmir/" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:d.marmil@proton.me?subject=Contact%20from%20GitHub"><img alt="d.marmil@proton.me" src="https://img.shields.io/badge/d.marmil%40proton.me-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white" /></a>
+  <a href="mailto:d.marmil@proton.me"><img alt="Email" src="https://img.shields.io/badge/Email-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white" /></a>
   <a href="https://github.com/Daniel-MarMil/Daniel-MarMil/releases/download/cv-2026-12/CV_DanielMM.pdf" target="_blank"><img alt="CV - Download PDF" src="https://img.shields.io/badge/CV-Download%20PDF-B31B1B?style=for-the-badge" /></a> 
 </p>
 
