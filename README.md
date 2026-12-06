@@ -10,7 +10,7 @@
 
 ## About me
 
-Software engineer with **7+ years of professional experience in C and C++**, the last five working fully remote. I've worked across the whole path of embedded and systems software: architecture, firmware on an RTOS and on embedded Linux, desktop control software, and the low-level debugging (gdb, valgrind) that real concurrency in production demands.
+Software engineer with **8+ years of professional experience in C and C++**, the last five working fully remote. I've worked across the whole path of embedded and systems software: architecture, firmware on an RTOS and on embedded Linux, desktop control software, and the low-level debugging (gdb, valgrind) that real concurrency in production demands.
 
 - **Scalian, for BSH (2021–2026)** · Senior software analyst and Technical Lead on induction hob firmware running on an RTOS, with safety functions written to MISRA C/C++. I took part in the software architecture of the new generation of boards and trained new team members.
 - **Indra, for Endesa (2019–2021)** · C++ on the legacy codebase of the application Endesa uses to manage its power stations. I designed a fault-isolation algorithm that splits the network in halves until it finds the faulty section, cutting the time to locate a fault from about 3 hours to under 3 minutes, so supply could be restored sooner.
