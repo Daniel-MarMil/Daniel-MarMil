@@ -42,4 +42,4 @@ In my own projects I use **Rust** (Axum, sqlx, PostgreSQL) and **Python**, and I
 
 - BSc in Computer Engineering, University of Málaga
 - MSc in Research in Software Engineering and Computer Systems, UNED (in progress)
-- Spanish (native) · English (B2, certified) · Italian (basic, learning)
+- Spanish (native) · English (B2) · Italian (basic)
